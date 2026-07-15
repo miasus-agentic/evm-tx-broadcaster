@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "evm-tx-broadcaster"
+version = "0.1.0"
+description = "Parallel multi-RPC EVM transaction broadcaster for minimum latency"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["aiohttp>=3.9.0"]
+
+[project.scripts]
+tx-broadcast = "cli:main"
